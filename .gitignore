@@ -1,5 +1,8 @@
 assessment.log
 config.json
+# The root config.json is the default configuration the README documents and
+# main.py loads; it holds no keys (they come from the environment), so it is tracked.
+!/config.json
 .DS_Store
 *.pyc
 __pycache__/
